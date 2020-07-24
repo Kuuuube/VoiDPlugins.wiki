@@ -1,0 +1,1 @@
+Deprecated in favor of [ExperimentalASFilter](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter)
