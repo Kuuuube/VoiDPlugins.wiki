@@ -1,6 +1,6 @@
 # Installation
 
-Donwnload the plugins from [Latest Releases](https://github.com/X9VoiD/OTDPlugins/actions)
+Donwnload the plugins from [latest releases](https://github.com/X9VoiD/OTDPlugins/actions)
 
 # Configuration Help
 
