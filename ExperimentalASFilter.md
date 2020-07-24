@@ -6,7 +6,7 @@ These are the different configuration knobs for the filter.
 ### Compensation
 Amount of time in milliseconds to compute into the future. Reduces perceived latency upon proper configuration.
 > *Over compensating may result in inaccurate and erratic cursor movement.*    
-> **Gets overridden by [Report Rate Synchronization](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#compensation)**
+> **Gets overridden by [Report Rate Synchronization](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#synchronize-to-report-rate)**
    
 ***
 ### Samples
