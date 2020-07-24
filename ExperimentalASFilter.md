@@ -6,7 +6,7 @@ These are the different configuration knobs for the filter.
 ### Compensation
 Amount of time in milliseconds to compute into the future. Reduces perceived latency upon proper configuration.
 > *Over compensating may result in inaccurate and erratic cursor movement.*    
-> **Gets overridden by [Report Rate Synchronization](https://github.com/X9VoiD/OTDPlugins/wiki/_new#synchronize-to-report-rate)**
+> **Gets overridden by [Report Rate Synchronization](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#compensation)**
    
 ***
 ### Samples
@@ -14,7 +14,7 @@ Determines how long of a history to keep to feed into the filter.
 
 A sample is defined as an update in cursor position.    
 
-Low sample count means faster response to a cursor's velocity/acceleration (check [Degree](https://github.com/X9VoiD/OTDPlugins/wiki/_new#degree)) but results to discontinuous cursor movement.    
+Low sample count means faster response to a cursor's velocity/acceleration (check [Degree](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#degree)) but results to discontinuous cursor movement.    
 High sample count means better cursor continuity but at the cost of possibly increasing latency when applied in conjunction to incompatible configurations.    
     
 > **Sample must be Degree +1!**    
@@ -35,7 +35,7 @@ Determines whether to convert cursor position scale to a maximum of 1. May or ma
     
 ***
 ### Synchronize to Report Rate
-Overrides then calculates [Compensation](https://github.com/X9VoiD/OTDPlugins/wiki/_new#compensation) using the report rate of the connected tablet.    
+Overrides then calculates [Compensation](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#compensation) using the report rate of the connected tablet.    
 > _Improves cursor continuity._    
 > **Uses Reports Ahead to determine how far in the future to predict the next cursor point**
     
