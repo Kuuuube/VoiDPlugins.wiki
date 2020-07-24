@@ -1,15 +1,15 @@
 # Configuration Help
 
 These are the different configuration knobs for the filter.
-***
 
-### Compensation
+
+## Compensation
 Amount of time in milliseconds to compute into the future. Reduces perceived latency upon proper configuration.
 > *Over compensating may result in inaccurate and erratic cursor movement.*    
 > **Gets overridden by [Report Rate Synchronization](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#synchronize-to-report-rate)**
    
-***
-### Samples
+
+## Samples
 Determines how long of a history to keep to feed into the filter.    
 
 A sample is defined as an update in cursor position.    
@@ -20,32 +20,34 @@ A sample is defined as an update in cursor position.
 > **Sample must be Degree +1!**    
 > *Good sample count for first degree is 5-8, second degree is 6-10*
 
-***
-### Degree
+
+## Degree
 Determines the complexity of prediction to compute by the filter.    
     
 First degree complexity (detects and predicts future velocity)    
 Second degree complexity (detects and predicts future acceleration)    
 > **Higher degrees are not recommended to use.**
     
-***
-### Normalize
+
+## Normalize
 Determines whether to convert cursor position scale to a maximum of 1. May or may not have any effect on the filter.    
 > **_Screen Width_ and _Screen Height_ have to be configured if turning on normalization**
     
-***
-### Synchronize to Report Rate
+
+## Synchronize to Report Rate
 Overrides then calculates [Compensation](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#compensation) using the report rate of the connected tablet.    
 > _Improves cursor continuity._    
 > **Requires Reports Ahead**
     
-****
-### Reports Ahead
+
+## Reports Ahead
 Calculates [Compensation](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#compensation) with:
 > `Report Rate * Reports Ahead`   
     
-> Effectively predicts a future cursor position when filter is configured properly.
-### Exponential Weighted Polynomial Regression
+> Effectively predicts a future cursor position when filter is configured properly.    
+    
+
+## Exponential Weighted Polynomial Regression
 Exponentially prioritize more recent cursor point samples in efforts of reducing latency when filtering with high sample counts.    
     
 ****
