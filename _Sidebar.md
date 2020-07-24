@@ -5,4 +5,5 @@
 
 ### Filters
 
+> #### [Advanced Anti Smoothing Filter](https://github.com/X9VoiD/OTDPlugins/wiki/Advanced-Anti-Smoothing-Filter)
 > #### [ExperimentalASFilter](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter)
