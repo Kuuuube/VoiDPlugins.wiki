@@ -54,4 +54,14 @@ Calculates [Compensation](https://github.com/X9VoiD/OTDPlugins/wiki/Experimental
 ## Exponential Weighted Polynomial Regression
 Exponentially prioritize more recent cursor point samples in efforts of reducing latency when filtering with high sample counts.    
     
-****
+
+# Recommended Settings (for 266hz tablets)
+
+| Settings | Value |
+| :--- | :--- |
+| Compensation | n/a |
+| Samples | 6 |
+| Degree | 1 |
+| Synchronize | Yes |
+| Reports Ahead | 8 |
+| Exponential | Yes |
