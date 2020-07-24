@@ -37,9 +37,14 @@ Determines whether to convert cursor position scale to a maximum of 1. May or ma
 ### Synchronize to Report Rate
 Overrides then calculates [Compensation](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#compensation) using the report rate of the connected tablet.    
 > _Improves cursor continuity._    
-> **Uses Reports Ahead to determine how far in the future to predict the next cursor point**
+> **Requires Reports Ahead**
     
 ****
+### Reports Ahead
+Calculates [Compensation](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#compensation) with:
+> `Report Rate * Reports Ahead`   
+    
+> Effectively predicts a future cursor position when filter is configured properly.
 ### Exponential Weighted Polynomial Regression
 Exponentially prioritize more recent cursor point samples in efforts of reducing latency when filtering with high sample counts.    
     
