@@ -1,3 +1,7 @@
+# About
+
+ExpASFilter uses machine learning techniques to process cursor points of up to N samples and M degree of complexity. It can be configured to be used as a latency compensation filter, or a low-latency jitter-reduction filter.
+
 # Installation
 
 Donwnload the plugins from [latest releases.](https://github.com/X9VoiD/OTDPlugins/actions)
