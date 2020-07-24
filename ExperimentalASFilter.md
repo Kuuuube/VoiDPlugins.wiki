@@ -18,8 +18,8 @@ Determines how long of a history to keep to feed into the filter.
 
 A sample is defined as an update in cursor position.    
 
-`Low sample count` means faster response to a cursor's velocity/acceleration (check [Degree](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#degree)) but results to discontinuous cursor movement.    
-`High sample count` means better cursor continuity but at the cost of possibly increasing latency when applied in conjunction to incompatible configurations.    
+* `Low sample count` means faster response to a cursor's velocity/acceleration (check [Degree](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter#degree)) but results to discontinuous cursor movement.    
+* `High sample count` means better cursor continuity but at the cost of possibly increasing latency when applied in conjunction to incompatible configurations.    
     
 > **Sample must be Degree +1!**    
 > *Good sample count for first degree is 5-8, second degree is 6-10*
