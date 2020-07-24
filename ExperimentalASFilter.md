@@ -1,3 +1,7 @@
+# Installation
+
+Donwnload the plugins from [Latest Releases](https://github.com/X9VoiD/OTDPlugins/actions)
+
 # Configuration Help
 
 These are the different configuration knobs for the filter.
