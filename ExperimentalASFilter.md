@@ -28,6 +28,8 @@ A sample is defined as an update in cursor position.
 * `Sample count` is generally a trade-off between CPU usage and accuracy.  
     
 > **Sample must be Degree +1!**    
+    
+> Greater than 50 samples might cause arithmetic overflow (cursor stuck on upper right part of screen)
 
 ### Complexity
 Determines the complexity of prediction to compute by the filter.    
@@ -38,7 +40,7 @@ Determines the complexity of prediction to compute by the filter.
 Determines how important the latest cursor position is. (Cumulative Multiplication)
 N weight means latest cursor position is N times more important than previous positions.
 
-> High weight values like 2 helps in preventing slow overshoot compensation.    
+> High weight values like 2 helps in preventing slow overshoot correction.    
     
 > A weight of 1 will smooth the cursor.
 
