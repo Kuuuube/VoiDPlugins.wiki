@@ -6,6 +6,7 @@ Automatically kills OEM tablet driver processes.
     
 | OEM | Support |
 | :-- | :-- |
-| Wacom | No |
+| Wacom | Yes |
 | XP Pen | Yes |
 | Gaomon | No |
+| Huion | No |
