@@ -11,7 +11,7 @@ Download the plugins from [latest releases.](https://github.com/X9VoiD/OTDPlugin
 These are the different configuration knobs for the filter.
 
 
-## Offset
+### Offset
 Amount of time in milliseconds to offset the prediction for the next point.    
 
 * Zero Offset - Filter will apply sub-zero latency cursor correction.
@@ -20,7 +20,7 @@ Amount of time in milliseconds to offset the prediction for the next point.
 > *Over compensating may result in inaccurate and erratic cursor movement.*    
    
 
-## Samples
+### Samples
 Determines how long of a history to keep to feed into the filter.    
 
 A sample is defined as an update in cursor position.    
@@ -29,18 +29,18 @@ A sample is defined as an update in cursor position.
     
 > **Sample must be Degree +1!**    
 
-## Complexity
+### Complexity
 Determines the complexity of prediction to compute by the filter.    
     
 > **Higher complexities might require normalization to work correctly.**
     
 
-## Normalize
+### Normalize
 Determines whether to convert cursor position scale to a maximum of 1. Helps when using high complexity    
 > **_Screen Width_ and _Screen Height_ have to be configured if turning on normalization**
     
 
-# Recommended Settings (for 266hz tablets)
+## Recommended Settings (for 266hz tablets)
 
 | Settings | Value |
 | :--- | :--- |
