@@ -34,7 +34,7 @@ A sample is defined as an update in cursor position.
 ### Complexity
 Determines the complexity of prediction to compute by the filter.    
     
-> **Higher complexities might require normalization to work correctly and hard to configure correctly.**
+> **Higher complexities might require normalization to work correctly and is hard to configure correctly.**
     
 ### Weight
 Determines how important the latest cursor position is. (Cumulative Multiplication)
