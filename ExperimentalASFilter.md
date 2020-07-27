@@ -14,7 +14,7 @@ These are the different configuration knobs for the filter.
 ### Offset
 Amount of time in milliseconds to offset the prediction for the next point.    
 
-* Zero Offset - Filter will apply sub-zero latency cursor correction.
+* Zero Offset - Filter will apply low latency cursor correction.
 * Positive Offset - Filter will try to predict future cursor position.
 * Negative Offset - Filter will delay cursor position to smooth out movement.
 > *Over compensating may result in inaccurate and erratic cursor movement.*    
@@ -32,8 +32,15 @@ A sample is defined as an update in cursor position.
 ### Complexity
 Determines the complexity of prediction to compute by the filter.    
     
-> **Higher complexities might require normalization to work correctly.**
+> **Higher complexities might require normalization to work correctly and hard to configure correctly.**
     
+### Weight
+Determines how important the latest cursor position is. (Cumulative Multiplication)
+N weight means latest cursor position is N times more important than previous positions.
+
+> High weight values like 2 helps in preventing slow overshoot compensation.    
+    
+> A weight of 1 will smooth the cursor.
 
 ### Normalize
 Determines whether to convert cursor position scale to a maximum of 1. Helps when using high complexity    
@@ -45,6 +52,7 @@ Determines whether to convert cursor position scale to a maximum of 1. Helps whe
 | Settings | Value |
 | :--- | :--- |
 | Compensation | 0 |
-| Samples | 20 |
+| Samples | 30 |
 | Complexity | 2 |
+| Weight | 2 |
 | Normalization | Yes |
