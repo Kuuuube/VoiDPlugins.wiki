@@ -53,7 +53,7 @@ Determines whether to convert cursor position scale to a maximum of 1. Helps whe
 
 | Settings | Value |
 | :--- | :--- |
-| Compensation | 0 |
+| Offset | 0 |
 | Samples | 30 |
 | Complexity | 2 |
 | Weight | 2 |
