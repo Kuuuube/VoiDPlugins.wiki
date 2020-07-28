@@ -27,7 +27,7 @@ A sample is defined as an update in cursor position.
 
 * `Sample count` is generally a trade-off between CPU usage and accuracy.  
     
-> **Sample must be Degree +1!**    
+> **Sample must not be lower than Complexity +1!**    
     
 > Greater than 50 samples might cause arithmetic overflow (cursor stuck on upper right part of screen)
 
