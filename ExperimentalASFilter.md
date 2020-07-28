@@ -49,7 +49,7 @@ Determines whether to convert cursor position scale to a maximum of 1. Helps whe
 > **_Screen Width_ and _Screen Height_ have to be configured if turning on normalization**
     
 
-## Recommended Settings (for 266hz tablets)
+## Recommended Settings (for 200+hz tablets)
 
 | Settings | Value |
 | :--- | :--- |
