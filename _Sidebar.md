@@ -5,7 +5,7 @@
 
 ##### Filters
 
-* ###### [ExperimentalASFilter](https://github.com/X9VoiD/OTDPlugins/wiki/ExperimentalASFilter)    
+* ###### [MLFilter](https://github.com/X9VoiD/OTDPlugins/wiki/MLFilter)    
     
     
 ##### Tools
