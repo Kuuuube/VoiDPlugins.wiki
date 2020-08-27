@@ -2,6 +2,10 @@
 
 * ##### [Home](https://github.com/X9VoiD/OTDPlugins/wiki)    
 
+##### Output Modes
+
+* ###### [TouchEmu](https://github.com/X9VoiD/OTDPlugins/wiki/TouchEmu)
+
 
 ##### Filters
 
@@ -11,8 +15,3 @@
 ##### Tools
 
 * ###### [OemKill](https://github.com/X9VoiD/OTDPlugins/wiki/OemKill)
-
-
-##### Output Modes
-
-* ###### [TouchEmu](https://github.com/X9VoiD/OTDPlugins/wiki/TouchEmu)
