@@ -4,7 +4,7 @@ MLFilter is a general purpose filter which uses machine learning techniques to p
 
 ## Installation
 
-Donwnload the plugins from [latest releases.](https://github.com/X9VoiD/OTDPlugins/actions)
+Download the plugins from [latest releases.](https://github.com/X9VoiD/OTDPlugins/actions)
 
 ## Configuration Help
 
@@ -38,6 +38,14 @@ Determines the complexity of prediction to compute by the filter.
 
 > **Higher complexities might require normalization to work correctly.**
 
+### Weight
+
+Determines how much more important the later samples will be
+
+* A Weight 2 for example will say that the later samples will be two times more important
+
+> **A low _Weight_ like 1.4 below will cause overshooting when using with low _Complexity_**
+
 ### Normalize
 
 Determines whether to convert cursor position scale to a maximum of 1. Helps when using high complexity.
@@ -52,13 +60,14 @@ Determines the amount of points to average from the output of the filter
 
 If enabled, averaging will happen _before_ the filter instead of _after._
 
-## Recommended Settings (for 266hz tablets)
+## Recommended Settings (for 200hz+ tablets)
 
 | Settings | Value |
 | :--- | :--- |
 | Compensation | 0 |
 | Samples | 20 |
 | Complexity | 2 |
+| Weight | 2 |
 | Normalization | Yes |
 | Averaging Samples | 0 |
 | Feed to Filter | No |
