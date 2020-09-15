@@ -1,17 +1,17 @@
-#### OTDPlugins
+#### VoiDPlugins
 
-* ##### [Home](https://github.com/X9VoiD/OTDPlugins/wiki)    
+* ##### [Home](https://github.com/X9VoiD/VoiDPlugins/wiki)    
 
 ##### Output Modes
 
-* ###### [TouchEmu](https://github.com/X9VoiD/OTDPlugins/wiki/TouchEmu)
+* ###### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
 
 
 ##### Filters
 
-* ###### [MLFilter](https://github.com/X9VoiD/OTDPlugins/wiki/MLFilter)    
+* ###### [MLFilter](https://github.com/X9VoiD/VoiDPlugins/wiki/MLFilter)    
 
 
 ##### Tools
 
-* ###### [OemKill](https://github.com/X9VoiD/OTDPlugins/wiki/OemKill)
+* ###### [OemKill](https://github.com/X9VoiD/VoiDPlugins/wiki/OemKill)
