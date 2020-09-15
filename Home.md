@@ -1,10 +1,10 @@
-# OTDPlugins Wiki
+# VoiDPlugins Wiki
 
-Welcome to the OTDPlugins wiki!
+Welcome to the VoiDPlugins wiki!
 
 ## Installation
 
-Select and Download plugins from [Github Actions](https://github.com/X9VoiD/OTDPlugins/actions), then unpack to this directory below
+Select and Download plugins from [Github Actions](https://github.com/X9VoiD/VoiDPlugins/actions), then unpack to this directory below
 
 #### Windows
 `%localappdata%\OpenTabletDriver\Plugins`
