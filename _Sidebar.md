@@ -5,7 +5,8 @@
 ##### Output Modes
 
 * ###### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
-
+* ###### [VMultiMode](https://github.com/X9VoiD/VoiDPlugins/wiki/VMultiMode)
+* ###### [WindowsInk](https://github.com/X9VoiD/VoiDPlugins/wiki/WindowsInk)
 
 ##### Filters
 
