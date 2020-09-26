@@ -30,44 +30,46 @@ A sample is defined as an update in cursor position.
 
 * `Sample count` is generally a trade-off between CPU usage and accuracy.  
 
-> **Sample must be Degree +1!**
+> *Sample must be Degree +1!*
 
 ### Complexity
 
 Determines the complexity of prediction to compute by the filter.
 
-> **Higher complexities might require normalization to work correctly.**
+> *Higher complexities might require normalization to work correctly.*
 
 ### Weight
 
-Determines how much more important the later samples will be
+Determines how much more important the later samples will be. This modifies how strict the MLFilter is with overshooting.
 
-* A Weight 2 for example will say that the later samples will be two times more important
+* A Weight 2 for example will say that the later samples will be two times more important.
 
-> **A low _Weight_ like 1.4 below will cause overshooting when using with low _Complexity_**
+> *A high _Weight_ like 1.5 might introduce jagged edges on the cursor.*
+
+> *A low _Weight_ like 1.1 below will cause overshooting when using with low _Complexity_.*
 
 ### Normalize
 
-Determines whether to convert cursor position scale to a maximum of 1. Helps when using high complexity.
-> **_Screen Width_ and _Screen Height_ have to be configured if turning on normalization**
+Determines whether to convert cursor position scale to a maximum of 1. Helps with stability when using high complexity and sample count.
+> *_Screen Width_ and _Screen Height_ have to be configured if turning on normalization.*
 
 ### Averaging Samples
 
-Determines the amount of points to average from the output of the filter
+Determines the amount of points to average from the output of the filter.
 > _Affects latency._
 
 ### Feed to Filter
 
 If enabled, averaging will happen _before_ the filter instead of _after._
 
-## Recommended Settings (for 200hz+ tablets)
+## Recommended Range for Settings (for 200hz+ tablets)
 
-| Settings | Value |
-| :--- | :--- |
-| Compensation | 0 |
-| Samples | 20 |
-| Complexity | 2 |
-| Weight | 2 |
-| Normalization | Yes |
-| Averaging Samples | 0 |
-| Feed to Filter | No |
+| Settings | Min Recommended Value | Max Recommended Value | Default Value |
+| :--- | :--- | :--- | :--- |
+| Compensation | -10 | 10 | 0 |
+| Samples | 12 | 25 | 20 |
+| Complexity | 1 | 2 | 2 |
+| Weight | 1.2 | 1.5 | 1.4 |
+| Normalization | _n/a_ | _n/a_ | Yes |
+| Averaging Samples | 0 | 4 | 0 |
+| Feed to Filter | _n/a_ | _n/a_ | No |
