@@ -8,6 +8,7 @@ This output mode enables pen pressure support for all apps compatible to Windows
   * Adobe Photoshop
   * Paint Tool SAI
   * Clip Studio Paint
+  * Corel Painter
 
 ## Installation
 
@@ -19,4 +20,4 @@ Install [VMulti](https://github.com/X9VoiD/VoiDPlugins/releases/tag/vmulti)
 
 ## Acknowledgements
 
-Huge thanks to [skyborgff](https://github.com/skyborgff) for the [base implementation!](https://github.com/skyborgff/OpenTabletDriverPlugins/tree/WindowsInk)
+Huge thanks to [skyborgff](https://github.com/skyborgff) for the [base implementation](https://github.com/skyborgff/OpenTabletDriverPlugins/tree/WindowsInk)!
