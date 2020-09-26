@@ -16,3 +16,7 @@ Download the plugins from [latest releases.](https://github.com/X9VoiD/OTDPlugin
 ## Requirements
 
 Install [VMulti](https://github.com/X9VoiD/VoiDPlugins/releases/tag/vmulti)
+
+## Acknowledgements
+
+Huge thanks to [skyborgff](https://github.com/skyborgff) for the [base implementation!](https://github.com/skyborgff/OpenTabletDriverPlugins/tree/WindowsInk)
