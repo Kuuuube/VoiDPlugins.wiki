@@ -6,14 +6,17 @@ Welcome to the VoiDPlugins wiki!
 
 Select and Download plugins from [Releases](https://github.com/X9VoiD/VoiDPlugins/releases/latest), then unpack to these directories below
 
-#### Windows
+### Windows
+
 `%localappdata%\OpenTabletDriver\Plugins`
 
-#### Linux
+### Linux
+
 `~/.config/OpenTabletDriver/Plugins`
 
-#### MacOS
-`$HOME/Library/Application Support/OpenTabletDriver/Plugins`    
+### MacOS
+
+`$HOME/Library/Application Support/OpenTabletDriver/Plugins`
 
 ## Plugins
 
