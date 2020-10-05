@@ -1,54 +1,45 @@
-# VoiDPlugins Wiki
+# VoiDPlugins ![.NET Core](https://github.com/X9VoiD/VoiDPlugins/workflows/.NET%20Core/badge.svg)
 
-Welcome to the VoiDPlugins wiki!
+VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.com/InfinityGhost/OpenTabletDriver).
 
 ## Installation
 
-Select and Download plugins from [Releases](https://github.com/X9VoiD/VoiDPlugins/releases/latest), then unpack to these directories below
+Select and Download plugins from [Latest Release](https://github.com/X9VoiD/VoiDPlugins/releases/latest), then unpack to these directories below.
 
-### Windows
+| Platform | Path |
+| :-- | :-- |
+| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
+| Linux | `~/.config/OpenTabletDriver/Plugins` |
+| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
 
-`%localappdata%\OpenTabletDriver\Plugins`
+# Plugins
 
-### Linux
+## Experimental
 
-`~/.config/OpenTabletDriver/Plugins`
+### [MeL](https://github.com/X9VoiD/VoiDPlugins/wiki/MeL)
 
-### MacOS
+      Machine Learning Plugin
 
-`$HOME/Library/Application Support/OpenTabletDriver/Plugins`
+## Output Modes
 
-## Plugins
+### [WindowsInk](https://github.com/X9VoiD/VoiDPlugins/wiki/WindowsInk)
 
-### Output Modes
+      Pen pressure support
+      100% compliance to Windows Ink
+      Upto 8192 levels of pressure
 
-- [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
-
-      Touch input emulation (RawInput incompatible)
-      Natural Scrolling everywhere
-
-- [VMultiMode](https://github.com/X9VoiD/VoiDPlugins/wiki/VMultiMode)
+### [VMultiMode](https://github.com/X9VoiD/VoiDPlugins/wiki/VMultiMode)
 
       Classic VMulti input emulation
       Supports both absolute and relative modes
 
-- [WindowsInk](https://github.com/X9VoiD/VoiDPlugins/wiki/WindowsInk)
+### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
 
-      Pen pressure support
-      100% compliance to Windows Ink
-      Up to 8192 levels of pressure
+      Touch input emulation (RawInput incompatible)
+      Natural Scrolling everywhere
 
-### Filters
+## Tools
 
-- [MLFilter](https://github.com/X9VoiD/VoidPlugins/wiki/MLFilter)
-
-      Noise Reduction
-      Machine Learning Prediction
-      Highly Configurable
-    > [HaHaBear](https://www.youtube.com/channel/UC2oeDq4MU9fUvPRVn2ZuYKw) simulator (when misconfigured)
-
-### Tools
-
-- [OemKill](https://github.com/X9VoiD/VoiDPlugins/wiki/OemKill)
+### [OemKill](https://github.com/X9VoiD/VoiDPlugins/wiki/OemKill)
 
       Automatically kill OEM Tablet Driver processes
