@@ -1,4 +1,4 @@
-# MeL
+# About
 
 Machine Learning Plugin for OpenTabletDriver
 
