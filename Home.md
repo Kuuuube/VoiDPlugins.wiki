@@ -4,7 +4,7 @@ Welcome to the VoiDPlugins wiki!
 
 ## Installation
 
-Select and Download plugins from [Github Actions](https://github.com/X9VoiD/VoiDPlugins/actions), then unpack to this directory below
+Select and Download plugins from [Releases](https://github.com/X9VoiD/VoiDPlugins/releases/latest), then unpack to these directories below
 
 #### Windows
 `%localappdata%\OpenTabletDriver\Plugins`
@@ -13,7 +13,7 @@ Select and Download plugins from [Github Actions](https://github.com/X9VoiD/VoiD
 `~/.config/OpenTabletDriver/Plugins`
 
 #### MacOS
-`$HOME/Library/Application Support/OpenTabletDriver/Plugins`
+`$HOME/Library/Application Support/OpenTabletDriver/Plugins`    
 
 ## Plugins
 
@@ -33,14 +33,14 @@ Select and Download plugins from [Github Actions](https://github.com/X9VoiD/VoiD
 
       Pen pressure support
       100% compliance to Windows Ink
-      Upto 8192 levels of pressure
+      Up to 8192 levels of pressure
 
 ### Filters
 
 - [MLFilter](https://github.com/X9VoiD/VoidPlugins/wiki/MLFilter)
 
       Noise Reduction
-      MachineLearning-based Prediction
+      Machine Learning Prediction
       Highly Configurable
     > [HaHaBear](https://www.youtube.com/channel/UC2oeDq4MU9fUvPRVn2ZuYKw) simulator (when misconfigured)
 
