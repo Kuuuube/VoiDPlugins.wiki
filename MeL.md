@@ -12,7 +12,7 @@ Machine Learning Plugin for OpenTabletDriver
 
 Download MeL from [Latest Release.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
 
-Then copy `MeL.dll` to:
+Then copy zip contents to:
 
 | Platform | Path |
 | :-- | :-- |
