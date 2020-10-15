@@ -10,7 +10,7 @@ Machine Learning Plugin for OpenTabletDriver
 
 ## Installation
 
-Download MeL from [Latest Release.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
+Download MeL from [Latest Releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
 
 Then copy zip contents to:
 
