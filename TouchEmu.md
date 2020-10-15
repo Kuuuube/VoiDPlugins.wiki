@@ -10,7 +10,7 @@ Emulates touch input on Windows 10 and enables all features available for touch 
 
 ## Installation
 
-Download TouchEmu from [Latest Releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
+Download TouchEmu from [latest releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
 
 Then copy zip contents to:
 
