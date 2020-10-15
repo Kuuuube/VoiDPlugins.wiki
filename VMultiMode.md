@@ -5,10 +5,18 @@ VMultiMode is a plugin providing two new output modes
       VMulti Absolute Output Mode
       VMulti Relative Output Mode
 
-## Installation
-
-Download the plugins from [latest releases.](https://github.com/X9VoiD/OTDPlugins/actions)
-
 ## Requirements
 
-Install [VMulti](https://github.com/X9VoiD/VoiDPlugins/releases/tag/vmulti)
+Install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/tag/v1.0)
+
+## Installation
+
+Download VMultiMode plugin from [latest releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
+
+Then copy zip contents to:
+
+| Platform | Path |
+| :-- | :-- |
+| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
+| Linux | `~/.config/OpenTabletDriver/Plugins` |
+| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
