@@ -7,11 +7,11 @@ VMultiMode is a plugin providing two new output modes
 
 ## Requirements
 
-Install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/tag/v1.0)
+Install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/latest)
 
 ## Installation
 
-Download VMultiMode plugin from [Latest Releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
+Download VMultiMode plugin from [latest releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
 
 Then copy zip contents to:
 
