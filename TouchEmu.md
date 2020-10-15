@@ -7,3 +7,15 @@ Emulates touch input on Windows 10 and enables all features available for touch 
 > ##### Hold to Right Click
 
 > ##### Hold-and-Drag to Select
+
+## Installation
+
+Download TouchEmu from [Latest Releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
+
+Then copy zip contents to:
+
+| Platform | Path |
+| :-- | :-- |
+| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
+| Linux | `~/.config/OpenTabletDriver/Plugins` |
+| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
