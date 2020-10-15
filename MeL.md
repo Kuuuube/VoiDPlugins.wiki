@@ -1,12 +1,12 @@
 # About
 
-Machine Learning Plugin for OpenTabletDriver
+Machine Learning Plugin for OpenTabletDriver.
 
 ## Parts
 
-### [MeLFilter](https://github.com/X9VoiD/VoiDPlugins/wiki/MeLFilter)
+> ### [MeLFilter](https://github.com/X9VoiD/VoiDPlugins/wiki/MeLFilter)
 
-### [MeLInterp](https://github.com/X9VoiD/VoiDPlugins/wiki/MeLInterp)
+> ### [MeLInterp](https://github.com/X9VoiD/VoiDPlugins/wiki/MeLInterp)
 
 ## Installation
 
@@ -61,6 +61,10 @@ Determines how much more important the later samples will be. This modifies how 
 > If you see your cursor getting jagged or jumps back-and-forth, it's because MeL tries too hard to correct itself (due to high `Weight`) when MeL decides that its decisions are too far away from the truth.
 
 ## Recommended Settings
+
+**The default values below are optimized for 250+hz tablet devices with hardware smoothing.**
+
+Minimum and Maximum recommended values are a hint for what values are sensible but not necessarily a limit.
 
 | Settings | Min Recommended Value | Max Recommended Value | Default Value |
 | :--- | :--- | :--- | :--- |
