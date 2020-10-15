@@ -58,7 +58,7 @@ Determines how much more important the later samples will be. This modifies how 
       A high Weight like 1.5 might introduce jagged edges on the cursor.  
       A low Weight like 1.1 below will cause overshooting when using with low Complexity.
 
-> If you see your cursor getting jagged or jumps back-and-forth, it's because MeL tries too hard to correct itself (due to high `Weight`) when MeL decides that its decisions are too far away from the truth.
+If you see your cursor getting jagged or jumps back-and-forth, it's because MeL tries too hard to correct itself (due to high `Weight`) when MeL decides that its decisions are too far away from the truth.
 
 ## Recommended Settings
 
