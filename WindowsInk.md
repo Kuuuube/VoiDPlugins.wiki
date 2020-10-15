@@ -14,7 +14,7 @@ This output mode enables pen pressure support for all apps compatible to Windows
 
 ## Requirements
 
-Install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/tag/v1.0)
+Install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/latest)
 
 ## Installation
 
