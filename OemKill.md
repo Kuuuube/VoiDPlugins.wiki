@@ -21,5 +21,5 @@ Then copy zip contents to:
 | Wacom | Yes |
 | XP Pen | Yes |
 | Gaomon | Yes |
-| VEIKK | No |
+| VEIKK | Yes |
 | Huion | No |
