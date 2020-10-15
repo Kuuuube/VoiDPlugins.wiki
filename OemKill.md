@@ -4,15 +4,22 @@ Automatically kills OEM tablet driver processes. (Windows only)
 
 ## Installation
 
-* Copy `OemKill.dll` into your platform's plugin directory. (see [Home](https://github.com/X9VoiD/OTDPlugins/wiki))
-* Open OpenTabletDriver.UX, go to `Tool` then enable OemKill.
-* Apply settings.
-    
+Download OemKill plugin from [Latest Releases](https://github.com/X9VoiD/vmulti-bin/releases/latest).
+
+Then copy zip contents to:
+
+| Platform | Path |
+| :-- | :-- |
+| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
+| Linux | `~/.config/OpenTabletDriver/Plugins` |
+| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
+
 ## Currently Identified OEM Drivers
     
 | OEM | Support |
 | :-- | :--: |
 | Wacom | Yes |
 | XP Pen | Yes |
-| Gaomon | No |
+| Gaomon | Yes |
+| VEIKK | No |
 | Huion | No |
