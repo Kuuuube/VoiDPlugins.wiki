@@ -37,7 +37,7 @@ Amount of time in milliseconds to offset the prediction for the next point.
 
 ### Samples
 
-Determines how long of a history to keep to feed into the filter.
+Determines how long of a history to keep to feed into MeL.
 
 A sample is defined as an update in cursor position.
 
@@ -47,11 +47,11 @@ A sample is defined as an update in cursor position.
 
 ### Complexity
 
-Determines the complexity of prediction to compute by the filter.
+Determines the complexity of prediction to compute by MeL.
 
 ### Weight
 
-Determines how much more important the later samples will be. This modifies how strict the MeL is with overshooting.
+Determines how much more important the later samples will be. This modifies how strict MeL is with overshooting.
 
 * A `Weight` of 2 for example will say that the later samples will be two times more important.
 
