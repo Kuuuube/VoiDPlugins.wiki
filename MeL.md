@@ -68,7 +68,7 @@ Minimum and Maximum recommended values are a hint for what values are sensible b
 
 | Settings | Min Recommended Value | Max Recommended Value | Default Value |
 | :--- | :--- | :--- | :--- |
-| Offset | -10 | 10 | **0** |
+| Offset | -10 | 5 | **0** |
 | Samples | 16 | 25 | **20** |
 | Complexity | 1 | 3 | **2** |
 | Weight | 1.15 | 1.8 | **1.4** |
