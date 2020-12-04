@@ -69,36 +69,11 @@ private static Vector2 ReverseMAFunc(IEnumerable<Vector2> trueHistory, Vector2 i
 }
 ```
 
-## Reverse CMA
+## Reverse EMA
 
 ### Math
 
-Cumulative Moving Average (CMA) is recursively defined as:
-
-![](https://latex.codecogs.com/svg.latex?\Large&space;S_n=S_{n-1}&plus;\frac{x_n-S_{n-1}}{N})
-
-And the following is the derivation to get ![](http://latex.codecogs.com/svg.latex?x_n) back:
-
-![](https://latex.codecogs.com/svg.latex?\Large&space;NS_n=NS_{n-1}+x_n-S_{n-1})
-
-![](https://latex.codecogs.com/svg.latex?\Large&space;x_n=NS_n-NS_{n-1}+S_{n-1})
-
-![](https://latex.codecogs.com/svg.latex?\Large&space;x_n=N(S_n-S_{n-1})+S_{n-1})
-
-### Code
-
-```cs
-private static Vector2 ReverseCMAFunc(Vector2 currentCMA, Vector2 lastCMA, int window)
-{
-    return (window * (currentCMA - lastCMA)) + lastCMA;
-}
-```
-
-## Reverse MCMA
-
-### Math
-
-Modified Cumulative Moving Average (MCMA) is the same as CMA but rewritten to use weights instead of windows:
+Exponential Moving Average (EMA) is defined as:
 
 ![](https://latex.codecogs.com/svg.latex?\Large&space;S_n=S_{n-1}+w(x_n-S_{n-1}))
 
@@ -111,31 +86,8 @@ And the following is the derivation to get ![](http://latex.codecogs.com/svg.lat
 ### Code
 
 ```cs
-private static Vector2 ReverseMCMAFunc(Vector2 currentMCMA, Vector2 lastMCMA, float weight)
-{
-    return ((currentMCMA - lastMCMA) / weight) + lastMCMA;
-}
-```
-
-## Reverse EMA
-
-### Math
-
-Exponential Moving Average (EMA) is recursively defined as:
-
-![](https://latex.codecogs.com/svg.latex?\Large&space;S_n=wx_n+S_{n-1}(1-w))
-
-And the following is the derivation to get ![](http://latex.codecogs.com/svg.latex?x_n) back:
-
-![](https://latex.codecogs.com/svg.latex?\Large&space;wx_n=S_n-S_{n-1}(1-w))
-
-![](http://latex.codecogs.com/svg.latex?%5CLarge%20x_n=%5Cfrac%7BS_n-S_%7Bn-1%7D(1-w)%7D%7Bw%7D)
-
-### Code
-
-```cs
 private static Vector2 ReverseEMAFunc(Vector2 currentEMA, Vector2 lastEMA, float weight)
 {
-    return (currentEMA - (lastEMA * (1 - weight))) / weight;
+    return ((currentEMA - lastEMA) / weight) + lastEMA;
 }
 ```
