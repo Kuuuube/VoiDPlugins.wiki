@@ -28,7 +28,7 @@ Below are the in-depth explanation and proofs to how and why Reconstructor works
 
 Tablets with smoothing employ some form of noise reduction to improve *drawing experience* at the cost of some latency. Reconstructor works by assuming that the smoothing algorithm done by the tablet's hardware is some form of moving average.
 
-As a sidenote, hawku's smoothing is a form of *cumulative moving average*.
+As a sidenote, hawku's smoothing is a form of *exponential moving average*.
 
 For the following equations, we will have to define several variables as the following:
 
@@ -73,7 +73,7 @@ private static Vector2 ReverseMAFunc(IEnumerable<Vector2> trueHistory, Vector2 i
 
 ### Math
 
-Exponential Moving Average (EMA) is defined as:
+Exponential Moving Average (EMA) is recursively defined as:
 
 ![](https://latex.codecogs.com/svg.latex?\Large&space;S_n=S_{n-1}+w(x_n-S_{n-1}))
 
