@@ -38,7 +38,7 @@ For the following equations, we will have to define several variables as the fol
 
 ![](https://latex.codecogs.com/svg.latex?\inline&space;N) is the amount of samples to consider, or alternatively, the window of the moving average
 
-![](https://latex.codecogs.com/svg.latex?\inline&space;w) is the weight applied by exponential moving average (EMA) or modified cumulative moving average (MCMA).
+![](https://latex.codecogs.com/svg.latex?\inline&space;w) is the weight applied by exponential moving average (EMA)
 
 ## Reverse MA
 
