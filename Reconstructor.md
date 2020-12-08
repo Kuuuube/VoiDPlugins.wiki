@@ -91,3 +91,7 @@ private static Vector2 ReverseEMAFunc(Vector2 currentEMA, Vector2 lastEMA, float
     return ((currentEMA - lastEMA) / weight) + lastEMA;
 }
 ```
+
+# Acknowledgement
+
+Big thanks to [InfinityGhost](https://github.com/InfinityGhost) for the initial idea about reversing the hardware smoothing itself instead of compensating for it through predictions.
