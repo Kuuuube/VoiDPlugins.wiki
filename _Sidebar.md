@@ -8,6 +8,10 @@
 
 * ###### [Reconstructor](https://github.com/X9VoiD/VoiDPlugins/wiki/Reconstructor)
 
+##### Filters
+
+* ###### [PrecisionControl](https://github.com/X9VoiD/VoiDPlugins/wiki/PrecisionControl)
+
 ##### Output Modes
 
 * ###### [WindowsInk](https://github.com/X9VoiD/VoiDPlugins/wiki/WindowsInk)
@@ -16,10 +20,8 @@
 
 * ###### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
 
-##### Filters
-
-* ###### [PrecisionControl](https://github.com/X9VoiD/VoiDPlugins/wiki/PrecisionControl)
-
 ##### Tools
 
 * ###### [OemKill](https://github.com/X9VoiD/VoiDPlugins/wiki/OemKill)
+
+* ###### [ScriptRunner](https://github.com/X9VoiD/VoiDPlugins/wiki/ScriptRunner)
