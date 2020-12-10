@@ -16,6 +16,10 @@
 
 * ###### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
 
+##### Filters
+
+* ###### [PrecisionControl](https://github.com/X9VoiD/VoiDPlugins/wiki/PrecisionControl)
+
 ##### Tools
 
 * ###### [OemKill](https://github.com/X9VoiD/VoiDPlugins/wiki/OemKill)
