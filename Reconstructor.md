@@ -75,7 +75,7 @@ private static Vector2 ReverseMAFunc(IEnumerable<Vector2> trueHistory, Vector2 i
 
 Exponential Moving Average (EMA) is recursively defined as:
 
-![](https://latex.codecogs.com/svg.latex?\Large&space;S_n=S_{n-1}+w(x_n-S_{n-1}))
+![](https://latex.codecogs.com/svg.latex?%5CLarge%20S_n=S_%7Bn-1%7D&plus;w(x_n-S_%7Bn-1%7D))
 
 And the following is the derivation to get ![](http://latex.codecogs.com/svg.latex?x_n) back:
 
