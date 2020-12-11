@@ -1,6 +1,6 @@
 # About
 
-Restores original data from smoothed data with 100% accuracy when the smoothing algorithm along its parameters is perfectly known.
+Restores original data from smoothed data with 100% accuracy when the smoothing algorithm along with its parameters is perfectly known.
 
 A mathematically perfect "anti-hardware-smoothing."
 
