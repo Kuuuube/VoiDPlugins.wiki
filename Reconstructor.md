@@ -18,7 +18,7 @@ Then copy zip contents to:
 
 ## Configuration
 
-Most of the explanation for the configurations are available as a tooltip. More information about moving averages can be found [here](https://en.wikipedia.org/wiki/Moving_average).
+Most of the explanation for the configurations are available as a tooltip. More information about moving averages can be found [here](https://en.wikipedia.org/wiki/Moving_average). Scroll down to the end for steps to achieving optimal configuration.
 
 # Technical Details
 
@@ -91,6 +91,14 @@ private static Vector2 ReverseEMAFunc(Vector2 currentEMA, Vector2 lastEMA, float
     return ((currentEMA - lastEMA) / weight) + lastEMA;
 }
 ```
+
+# Optimal Window/Weight
+
+@[AbstractQbit](https://github.com/AbstractQbit)
+
+> Right now the best you can do when finding EMA weight is try and find a minimal value that doesn't overshoot. You can test overshoot by placing some object with an angle on the tablet, holding it firmly and ramming the corner with your pen at a high speed, preferably in a way that makes pen tip stop suddenly. If the cursor on screen bounces back when stopping, it overshoots.
+
+![gif](https://i.ibb.co/vz1mZP4/ema.gif)
 
 # Acknowledgement
 
