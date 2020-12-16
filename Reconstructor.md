@@ -98,7 +98,7 @@ private static Vector2 ReverseEMAFunc(Vector2 currentEMA, Vector2 lastEMA, float
 
 > Right now the best you can do when finding EMA weight is try and find a minimal value that doesn't overshoot. You can test overshoot by placing some object with an angle on the tablet, holding it firmly and ramming the corner with your pen at a high speed, preferably in a way that makes pen tip stop suddenly. If the cursor on screen bounces back when stopping, it overshoots.
 
-![gif](https://i.ibb.co/vz1mZP4/ema.gif)
+![gif](https://i.postimg.cc/CL2fpJJt/ema.gif)
 
 # Acknowledgement
 
