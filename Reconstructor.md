@@ -94,6 +94,8 @@ private static Vector2 ReverseEMAFunc(Vector2 currentEMA, Vector2 lastEMA, float
 
 # Optimal Window/Weight
 
+A good starting point is Reverse EMA 0.5.
+
 @[AbstractQbit](https://github.com/AbstractQbit)
 
 > Right now the best you can do when finding EMA weight is try and find a minimal value that doesn't overshoot. You can test overshoot by placing some object with an angle on the tablet, holding it firmly and ramming the corner with your pen at a high speed, preferably in a way that makes pen tip stop suddenly. If the cursor on screen bounces back when stopping, it overshoots.
