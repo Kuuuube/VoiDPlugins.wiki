@@ -12,9 +12,7 @@ VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.
 
 ### [Reconstructor](https://github.com/X9VoiD/VoiDPlugins/wiki/Reconstructor)
 
-      Restores original data from smoothed data with 100% accuracy
-          when the smoothing algorithm along its parameters is perfectly known
-      A mathematically perfect "anti-hardware-smoothing"
+      Mathematically perfect "anti-hardware-smoothing"
 
 ## Filters
 
@@ -33,7 +31,6 @@ VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.
 ### [VMultiMode](https://github.com/X9VoiD/VoiDPlugins/wiki/VMultiMode)
 
       Classic VMulti input emulation
-      Supports both absolute and relative modes
 
 ### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
 
@@ -48,4 +45,4 @@ VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.
 
 ### [ScriptRunner](https://github.com/X9VoiD/VoiDPlugins/wiki/ScriptRunner)
 
-      Bind scripts or programs to OTD
+      Bind shell commands, scripts or programs to OTD
