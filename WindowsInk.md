@@ -2,8 +2,8 @@
 
 WindowsInk provides two new output modes
 
-      Artist Mode (Windows Ink)
-      Artist Mode (Relative Windows Ink)
+      Windows Ink Absolute Mode
+      Windows Ink Relative Mode
 
 This output mode enables pen pressure support for all apps compatible to Windows Ink API like:
   * Adobe Photoshop
@@ -14,19 +14,29 @@ This output mode enables pen pressure support for all apps compatible to Windows
 
 ## Requirements
 
-Install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/latest)
+It is necessary that you install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/latest)
+
+## Setup
+
+In order for WindowsInk to work, you'll have to set it as the active output mode of OTD as follows:
+
+![Absolute](https://user-images.githubusercontent.com/10338031/103213362-68d20780-4948-11eb-806e-a013928466d0.png)
+
+(You may choose either the absolute or relative variant)
+
+Then go to OTD -> Bindings, and then right click tip binding to open Advanced Binding Editor. Set it as follows:
+
+![image](https://user-images.githubusercontent.com/10338031/103213787-b69b3f80-4949-11eb-8f69-695a1096c139.png)
+
+At this point, WindowsInk plugin is now properly set up, but for better experience it is recommended that you also do the following bindings:
+
+![image](https://user-images.githubusercontent.com/10338031/103214016-58bb2780-494a-11eb-9633-a80fcc213564.png)
+
+Don't forget to hit Apply! 🍞 
 
 ## Installation
 
-Download WindowsInk plugin from [latest releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
 
-Then copy zip contents to:
-
-| Platform | Path |
-| :-- | :-- |
-| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
-| Linux | `~/.config/OpenTabletDriver/Plugins` |
-| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
 
 ## Acknowledgements
 
