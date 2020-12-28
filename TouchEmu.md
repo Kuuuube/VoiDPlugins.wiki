@@ -2,20 +2,22 @@
 
 Emulates touch input on Windows 10 and enables all features available for touch devices except multi-touch:
 
-> ##### Natural Scrolling    
+> Natural Scrolling    
 
-> ##### Hold to Right Click
+> Hold to Right Click
 
-> ##### Hold-and-Drag to Select
+> Hold-and-Drag to Select
 
 ## Installation
 
-Download TouchEmu from [latest releases.](https://github.com/X9VoiD/VoiDPlugins/releases/latest)
+OTD -> Plugins -> Plugin Manager -> TouchEmu -> Install
 
-Then copy zip contents to:
+## Setup
 
-| Platform | Path |
-| :-- | :-- |
-| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
-| Linux | `~/.config/OpenTabletDriver/Plugins` |
-| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
+In order for TouchEmu to work, you'll have to set it as the active output mode of OTD as follows:
+
+![image](https://user-images.githubusercontent.com/10338031/103216321-bd798080-4950-11eb-8e68-8c2d4dc9651c.png)
+
+> Notes: Unbind pen tip
+
+Don't forget to hit Apply! 🍞
