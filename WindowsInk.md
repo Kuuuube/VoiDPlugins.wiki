@@ -5,16 +5,21 @@ WindowsInk provides two new output modes
       Windows Ink Absolute Mode
       Windows Ink Relative Mode
 
-This output mode enables pen pressure support for all apps compatible to Windows Ink API like:
+These output modes enable pen pressure support for all apps compatible with Windows Ink API like:
   * Adobe Photoshop
   * Paint Tool SAI
   * Clip Studio Paint
+  * Krita
   * Corel Painter
   * etc...
 
 ## Requirements
 
 It is necessary that you install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/latest)
+
+## Installation
+
+OTD -> Plugins -> Plugin Manager -> WindowsInk -> Install
 
 ## Setup
 
@@ -33,10 +38,6 @@ At this point, WindowsInk plugin is now properly set up, but for better experien
 ![image](https://user-images.githubusercontent.com/10338031/103214016-58bb2780-494a-11eb-9633-a80fcc213564.png)
 
 Don't forget to hit Apply! 🍞 
-
-## Installation
-
-
 
 ## Acknowledgements
 
