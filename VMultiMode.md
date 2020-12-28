@@ -13,7 +13,7 @@ The advantage over OTD's built-in output modes is the ability to inject inputs t
 
 ### Disadvantages
 
-This method is not advertised by OTD and peppy since this is a *kernel-level input injection* which cannot be detected easily if used for illegal purposes like cheating. Although not humanly perceivable, it also has a slightly higher latency, since the input has to pass through the VMulti device first before reaching Windows
+This method is not advertised by OTD and peppy since this is a *kernel-level input injection* which cannot be detected easily if used for illegal purposes like cheating. Although not humanly perceivable, it also has a slightly higher latency since the input has to pass through the VMulti device first before reaching Windows.
 
 ## Requirements
 
@@ -28,6 +28,8 @@ OTD -> Plugins -> Plugin Manager -> VMultiMode -> Install
 In order for VMultiMode to work, you'll have to set it as the active output mode of OTD as follows:
 
 ![image](https://user-images.githubusercontent.com/10338031/103215576-b6ea0980-494e-11eb-9a57-b6b6648a4c48.png)
+
+(You may choose either the absolute or relative variant)
 
 Then go to OTD -> Bindings, and then right click tip binding to open Advanced Binding Editor. Set it as follows:
 
