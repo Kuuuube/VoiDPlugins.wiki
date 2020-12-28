@@ -2,16 +2,6 @@
 
 VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.com/InfinityGhost/OpenTabletDriver).
 
-## Installation
-
-Select and Download plugins from [Latest Release](https://github.com/X9VoiD/VoiDPlugins/releases/latest), then unpack to these directories below.
-
-| Platform | Path |
-| :-- | :-- |
-| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
-| Linux | `~/.config/OpenTabletDriver/Plugins` |
-| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
-
 # Plugins
 
 ## Experimental
