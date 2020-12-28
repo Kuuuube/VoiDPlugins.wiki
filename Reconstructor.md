@@ -6,15 +6,7 @@ A mathematically perfect "anti-hardware-smoothing."
 
 ## Installation
 
-No official release yet so download it from [here](https://github.com/X9VoiD/VoiDPlugins/actions) and use OTD [dev build](https://github.com/InfinityGhost/OpenTabletDriver/actions?query=event%3Apush)
-
-Then copy zip contents to:
-
-| Platform | Path |
-| :-- | :-- |
-| Windows | `%localappdata%\OpenTabletDriver\Plugins` |
-| Linux | `~/.config/OpenTabletDriver/Plugins` |
-| MacOS | `$HOME/Library/Application Support/OpenTabletDriver/Plugins` |
+OTD -> Plugins -> Plugin Manager -> Reconstructor -> Install
 
 ## Configuration
 
@@ -41,6 +33,8 @@ For the following equations, we will have to define several variables as the fol
 ![](https://latex.codecogs.com/svg.latex?\inline&space;w) is the weight applied by exponential moving average (EMA)
 
 ## Reverse MA
+
+> This is removed as of v0.2.2, but will still be included in explanations for the sake of showing that we can indeed retrieve the original data from a smoothed input on various algorithms
 
 ### Math
 
