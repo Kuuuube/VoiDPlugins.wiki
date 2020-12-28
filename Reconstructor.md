@@ -6,7 +6,7 @@ A mathematically perfect "anti-hardware-smoothing."
 
 ## Installation
 
-Download Reconstructor from [latest releases](https://github.com/X9VoiD/VoiDPlugins/releases/latest). (No official release yet so download it from [here](https://github.com/X9VoiD/VoiDPlugins/actions) and use OTD [dev build](https://github.com/InfinityGhost/OpenTabletDriver/actions))
+Download Reconstructor from [latest releases](https://github.com/X9VoiD/VoiDPlugins/releases/latest). (No official release yet so download it from [here](https://github.com/X9VoiD/VoiDPlugins/actions) and use OTD [dev build](https://github.com/InfinityGhost/OpenTabletDriver/actions?query=event%3Apush))
 
 Then copy zip contents to:
 
