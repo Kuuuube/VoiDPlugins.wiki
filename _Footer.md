@@ -1,1 +1,1 @@
-### [OpenTabletDriver](https://github.com/InfinityGhost/OpenTabletDriver)
+[OpenTabletDriver](https://github.com/InfinityGhost/OpenTabletDriver)
