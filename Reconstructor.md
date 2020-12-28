@@ -10,11 +10,14 @@ OTD -> Plugins -> Plugin Manager -> Reconstructor -> Install
 
 ## Configuration
 
-Most of the explanation for the configurations are available as a tooltip. More information about moving averages can be found [here](https://en.wikipedia.org/wiki/Moving_average). Scroll down to the end for steps to achieving optimal configuration.
+- EMA Weight - Range: [0 - 1]
+> Higher values means less effect to input. 1 means no effect.
+
+[Click here](https://github.com/X9VoiD/VoiDPlugins/wiki/Reconstructor#optimal-windowweight) for steps to achieving optimal configuration.
 
 # Technical Details
 
-Below are the in-depth explanation and proofs to how and why Reconstructor works, explained through showing the derivation for the reconstruction of original data from smoothed data.
+More information about moving averages can be found [here](https://en.wikipedia.org/wiki/Moving_average).
 
 ## How it works
 
@@ -86,7 +89,7 @@ private static Vector2 ReverseEMAFunc(Vector2 currentEMA, Vector2 lastEMA, float
 }
 ```
 
-# Optimal Window/Weight
+# Optimal Configuration
 
 A good starting point is Reverse EMA 0.5.
 
@@ -95,6 +98,12 @@ A good starting point is Reverse EMA 0.5.
 > Right now the best you can do when finding EMA weight is try and find a minimal value that doesn't overshoot. You can test overshoot by placing some object with an angle on the tablet, holding it firmly and ramming the corner with your pen at a high speed, preferably in a way that makes pen tip stop suddenly. If the cursor on screen bounces back when stopping, it overshoots.
 
 ![](https://github.com/X9VoiD/aaa/blob/master/ema.gif)
+
+- Set EMA Weight to 0.5
+- Test for overshoot
+- If overshooting, increase EMA Weight
+- If undershooting (the feeling of smoothing is still there), decrease EMA Weight
+- Repeat steps 2-4 until satisfied
 
 # Acknowledgement
 
