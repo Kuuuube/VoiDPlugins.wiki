@@ -11,7 +11,7 @@ OTD -> Plugins -> Plugin Manager -> Reconstructor -> Install
 ## Configuration
 
 - EMA Weight - Range: [0 - 1]
-> Higher values means less effect to input. 1 means no effect.
+> Higher values means less effect on input. 1 means no effect.
 
 [Click here](https://github.com/X9VoiD/VoiDPlugins/wiki/Reconstructor#optimal-windowweight) for steps to achieving optimal configuration.
 
