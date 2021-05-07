@@ -29,7 +29,7 @@ In order for WindowsInk to work, you'll have to set it as the active output mode
 
 (You may choose either the absolute or relative variant)
 
-Then go to OTD -> Bindings, and then right click tip binding to open Advanced Binding Editor. Set it as follows:
+Then go to OTD -> Bindings, and then click on the small button on the right side of the tip binding. Set it as follows:
 
 ![image](https://user-images.githubusercontent.com/10338031/103213787-b69b3f80-4949-11eb-8f69-695a1096c139.png)
 
