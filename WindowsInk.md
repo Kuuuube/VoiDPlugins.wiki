@@ -37,7 +37,9 @@ At this point, WindowsInk plugin is now properly set up, but for better experien
 
 ![image](https://user-images.githubusercontent.com/10338031/103214016-58bb2780-494a-11eb-9633-a80fcc213564.png)
 
-Don't forget to hit Apply! 🍞 
+Don't forget to hit Apply! 🍞
+
+> If pressure is not detected on the drawing software make sure that you enable "Windows Ink" or "Windows 8+ Mode" in their settings.
 
 ## Acknowledgements
 
