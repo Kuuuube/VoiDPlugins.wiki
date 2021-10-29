@@ -20,8 +20,6 @@
 
 * ###### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
 
-##### Tools
-
-* ###### [OemKill](https://github.com/X9VoiD/VoiDPlugins/wiki/OemKill)
+##### Bindings
 
 * ###### [ScriptRunner](https://github.com/X9VoiD/VoiDPlugins/wiki/ScriptRunner)
