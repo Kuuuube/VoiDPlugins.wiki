@@ -18,6 +18,6 @@ In order for TouchEmu to work, you'll have to set it as the active output mode o
 
 ![image](https://user-images.githubusercontent.com/10338031/103216321-bd798080-4950-11eb-8e68-8c2d4dc9651c.png)
 
-> Notes: Unbind pen tip
+**Warning: _Unbind pen tip and other normal mouse buttons to prevent crashes._**
 
 Don't forget to hit Apply! 🍞
