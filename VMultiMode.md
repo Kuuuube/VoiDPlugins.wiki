@@ -13,7 +13,7 @@ The advantage over OTD's built-in output modes is the ability to inject inputs t
 
 ### Disadvantages
 
-This method is not recommended by OTD and peppy since this is a *kernel-level input injection driver* which cannot be detected easily if used for malicious purposes like cheating. Although not humanly perceivable, it also has a slightly higher latency since the input has to pass through the VMulti device first before reaching Windows.
+This method is not recommended by OTD since this is a *kernel-level input injection driver* which cannot be detected easily if used for malicious purposes like cheating. Although not humanly perceivable, it also has a slightly higher latency since the input has to pass through the VMulti device first before reaching Windows.
 
 ## Requirements
 
