@@ -41,6 +41,15 @@ Don't forget to hit Apply! 🍞
 
 > If pressure is not detected on the drawing software make sure that you enable "Windows Ink" or "Windows 8+ Mode" in their settings.
 
+## Commonly Asked Questions
+
+### Mouse bindings are not working!
+
+Windows Ink cursor and the normal mouse cursor are separate entities within Windows and has different capabilities. A Windows Ink cursor do not have the ability to send a "normal" mouse left/right/middle click. Use the Windows Ink bindings instead.
+
+- Left click is equivalent to Pen tip.
+- Right click is equivalent to Pen button.
+
 ## Acknowledgements
 
 Huge thanks to [skyborgff](https://github.com/skyborgff) for the [base implementation](https://github.com/skyborgff/OpenTabletDriverPlugins/tree/WindowsInk)!
