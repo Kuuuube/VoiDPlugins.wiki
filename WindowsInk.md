@@ -43,6 +43,10 @@ Don't forget to hit Apply! 🍞
 
 ## Commonly Asked Questions
 
+### Windows Ink is not responding to pen input!
+
+If you're not receiving a notification saying that [you should install VMulti driver](https://github.com/X9VoiD/vmulti-bin), follow its instructions for updating VMulti driver.
+
 ### Mouse bindings are not working!
 
 Windows Ink cursor and the normal mouse cursor are separate entities within Windows and has different capabilities. A Windows Ink cursor do not have the ability to send a "normal" mouse left/right/middle click. Use the Windows Ink bindings instead.
