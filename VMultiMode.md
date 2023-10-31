@@ -17,7 +17,7 @@ This method is not recommended by OTD since this is a *kernel-level input inject
 
 ## Requirements
 
-It is necessary that you install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/latest)
+**Install [VMulti driver](https://github.com/X9VoiD/vmulti-bin/releases/latest).**
 
 ## Installation
 
