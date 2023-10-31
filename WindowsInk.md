@@ -15,7 +15,8 @@ These output modes enable pen pressure support for all apps compatible with Wind
 
 ## Requirements
 
-It is necessary that you install [VMulti](https://github.com/X9VoiD/vmulti-bin/releases/latest)
+- **Install [VMulti driver](https://github.com/X9VoiD/vmulti-bin/releases/latest).**
+- **Enable "Windows Ink" or "Windows 8+ Mode" in settings of your drawing application.**
 
 ## Installation
 
@@ -38,8 +39,6 @@ At this point, WindowsInk plugin is now properly set up, but for better experien
 ![image](https://user-images.githubusercontent.com/10338031/103214016-58bb2780-494a-11eb-9633-a80fcc213564.png)
 
 Don't forget to hit Apply! 🍞
-
-> If pressure is not detected on the drawing software make sure that you enable "Windows Ink" or "Windows 8+ Mode" in their settings.
 
 ## Commonly Asked Questions
 
