@@ -17,6 +17,7 @@ These output modes enable pen pressure support for all apps compatible with Wind
 
 - **Install [VMulti driver](https://github.com/X9VoiD/vmulti-bin/releases/latest).**
 - **Enable "Windows Ink" or "Windows 8+ Mode" in settings of your drawing application.**
+- When experiencing issues, make sure to read and follow the entirety of this page, or visit "Commonly Asked Questions" below.
 
 ## Installation
 
