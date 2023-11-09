@@ -28,8 +28,7 @@ OTD -> Plugins -> Plugin Manager -> VMultiMode -> Install
 In order for VMultiMode to work, you'll have to set it as the active output mode of OTD as follows:
 
 ![image](https://user-images.githubusercontent.com/10338031/103215576-b6ea0980-494e-11eb-9a57-b6b6648a4c48.png)
-
-(You may choose either the absolute or relative variant)
+> You may choose either the absolute or relative variant
 
 Then go to OTD -> Pen Settings, and then click on the small button on the right side of the tip binding. Set it as follows:
 
