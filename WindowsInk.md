@@ -7,7 +7,7 @@ WindowsInk provides two new output modes
 
 These output modes enable pen pressure support for all apps compatible with Windows Ink API like:
   * Adobe Photoshop
-  * Paint Tool SAI
+  * Paint Tool SAI 2 (SAI 1 is not supported)
   * Clip Studio Paint
   * Krita
   * Corel Painter
