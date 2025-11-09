@@ -30,7 +30,8 @@ In order for VMultiMode to work, you'll have to set it as the active output mode
 ![image](https://user-images.githubusercontent.com/10338031/103215576-b6ea0980-494e-11eb-9a57-b6b6648a4c48.png)
 > You may choose either the absolute or relative variant
 
-Then go to OTD -> Pen Settings, and then click on the small button on the right side of the tip binding. Set it as follows:
+
+Then go to OTD -> Pen Settings. Verify that the pen tip is set to `Adaptive Binding: (Binding: Tip)` or click on the small button on the right side of the tip binding. Set it as follows:
 
 ![image](https://user-images.githubusercontent.com/10338031/103215773-4c859900-494f-11eb-8e47-86b5e47769ee.png)
 
