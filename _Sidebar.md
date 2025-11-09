@@ -1,25 +1,25 @@
 #### VoiDPlugins
 
-* ##### [Home](https://github.com/X9VoiD/VoiDPlugins/wiki)
+* ##### [Home](https://github.com/Kuuuube/VoiDPlugins/wiki)
 
 ##### Experimental
 
-* ###### [MeL](https://github.com/X9VoiD/VoiDPlugins/wiki/MeL)
+* ###### [MeL](https://github.com/Kuuuube/VoiDPlugins/wiki/MeL)
 
-* ###### [Reconstructor](https://github.com/X9VoiD/VoiDPlugins/wiki/Reconstructor)
+* ###### [Reconstructor](https://github.com/Kuuuube/VoiDPlugins/wiki/Reconstructor)
 
 ##### Filters
 
-* ###### [PrecisionControl](https://github.com/X9VoiD/VoiDPlugins/wiki/PrecisionControl)
+* ###### [PrecisionControl](https://github.com/Kuuuube/VoiDPlugins/wiki/PrecisionControl)
 
 ##### Output Modes
 
-* ###### [WindowsInk](https://github.com/X9VoiD/VoiDPlugins/wiki/WindowsInk)
+* ###### [WindowsInk](https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsInk)
 
-* ###### [VMultiMode](https://github.com/X9VoiD/VoiDPlugins/wiki/VMultiMode)
+* ###### [VMultiMode](https://github.com/Kuuuube/VoiDPlugins/wiki/VMultiMode)
 
-* ###### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
+* ###### [TouchEmu](https://github.com/Kuuuube/VoiDPlugins/wiki/TouchEmu)
 
 ##### Bindings
 
-* ###### [ScriptRunner](https://github.com/X9VoiD/VoiDPlugins/wiki/ScriptRunner)
+* ###### [ScriptRunner](https://github.com/Kuuuube/VoiDPlugins/wiki/ScriptRunner)

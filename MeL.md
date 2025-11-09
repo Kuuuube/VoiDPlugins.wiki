@@ -4,9 +4,9 @@ Machine Learning Plugin for OpenTabletDriver.
 
 ## Parts
 
-> ### [MeLFilter](https://github.com/X9VoiD/VoiDPlugins/wiki/MeLFilter)
+> ### [MeLFilter](./MeLFilter)
 
-> ### [MeLInterp](https://github.com/X9VoiD/VoiDPlugins/wiki/MeLInterp)
+> ### [MeLInterp](./MeLInterp)
 
 ## Installation
 

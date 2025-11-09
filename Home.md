@@ -1,4 +1,4 @@
-# VoiDPlugins ![.NET Core](https://github.com/X9VoiD/VoiDPlugins/workflows/.NET%20Core/badge.svg)
+# VoiDPlugins
 
 VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.com/InfinityGhost/OpenTabletDriver).
 
@@ -6,39 +6,39 @@ VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.
 
 ## Experimental
 
-### [MeL](https://github.com/X9VoiD/VoiDPlugins/wiki/MeL)
+### [MeL](./MeL)
 
       Machine Learning Plugin
 
-### [Reconstructor](https://github.com/X9VoiD/VoiDPlugins/wiki/Reconstructor)
+### [Reconstructor](./Reconstructor)
 
       Mathematically perfect "anti-hardware-smoothing"
 
 ## Filters
 
-### [PrecisionControl](https://github.com/X9VoiD/VoiDPlugins/wiki/PrecisionControl)
+### [PrecisionControl](./PrecisionControl)
 
       Dynamic sensitivity switching
 
 ## Output Modes
 
-### [WindowsInk](https://github.com/X9VoiD/VoiDPlugins/wiki/WindowsInk)
+### [WindowsInk](./WindowsInk)
 
       Pen pressure support
       100% compliance to Windows Ink
       Upto 8192 levels of pressure
 
-### [VMultiMode](https://github.com/X9VoiD/VoiDPlugins/wiki/VMultiMode)
+### [VMultiMode](./VMultiMode)
 
       Classic VMulti input emulation
 
-### [TouchEmu](https://github.com/X9VoiD/VoiDPlugins/wiki/TouchEmu)
+### [TouchEmu](./TouchEmu)
 
       Touch input emulation (RawInput incompatible)
       Natural Scrolling everywhere
 
 ## Bindings
 
-### [ScriptRunner](https://github.com/X9VoiD/VoiDPlugins/wiki/ScriptRunner)
+### [ScriptRunner](./ScriptRunner)
 
       Bind shell commands, scripts or programs to OTD
