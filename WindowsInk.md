@@ -53,10 +53,16 @@ If you're not receiving a notification saying that [you should install VMulti dr
 
 ### Mouse bindings are not working!
 
-Windows Ink cursor and the normal mouse cursor are separate entities within Windows and has different capabilities. A Windows Ink cursor do not have the ability to send a "normal" mouse left/right/middle click. Use the Windows Ink bindings instead.
+Windows Ink cursor and the normal mouse cursor are separate entities within Windows and has different capabilities. A Windows Ink cursor does not have the ability to send a "normal" mouse left/right/middle click.
+
+You should try to use the Windows Ink or adaptive bindings instead.
 
 - Left click is equivalent to Pen tip.
 - Right click is equivalent to Pen button.
+
+Also consider using keyboard key bindings if you are able to set a keyboard key shortcut in your application for the action you need.
+
+If you must use mouse button bindings, there is partial support by switching and syncing cursors on the fly as mouse button binds are pressed. However, some applications may not respond properly to this.
 
 ## Acknowledgements
 
