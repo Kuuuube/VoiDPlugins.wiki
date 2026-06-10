@@ -30,9 +30,8 @@ VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.
 
 ### [WindowsPenPointer](./WindowsPenPointer)
 
-      Pen pressure support
-      100% compliance to Windows Ink
-      Upto 16384 levels of pressure
+      Basic pen pressure support
+      No extra driver installs required
 
 ### [VMultiMode](./VMultiMode)
 
