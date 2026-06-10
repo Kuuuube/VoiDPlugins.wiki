@@ -16,6 +16,8 @@
 
 * ###### [WindowsInk](https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsInk)
 
+* ###### [WindowsPenPointer](https://github.com/Kuuuube/VoiDPlugins/wiki/WindowsPenPointer)
+
 * ###### [VMultiMode](https://github.com/Kuuuube/VoiDPlugins/wiki/VMultiMode)
 
 * ###### [TouchEmu](https://github.com/Kuuuube/VoiDPlugins/wiki/TouchEmu)
