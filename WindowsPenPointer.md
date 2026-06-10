@@ -27,7 +27,7 @@ OTD -> Plugins -> Plugin Manager -> WindowsInk -> Install
 
 In order for WindowsInk to work, you'll have to set it as the active output mode of OTD as follows:
 
-![Absolute](https://user-images.githubusercontent.com/10338031/103213362-68d20780-4948-11eb-806e-a013928466d0.png)
+![Absolute](https://github.com/user-attachments/assets/a465d7c4-c328-406b-be86-e4dd0b6d3731)
 
 (You may choose either the absolute or relative variant)
 
@@ -35,10 +35,11 @@ In order for WindowsInk to work, you'll have to set it as the active output mode
 
 Then go to OTD -> Pen Settings. Verify that the pen tip is set to `Adaptive Binding: (Binding: Tip)` or click on the small button on the right side of the tip binding and set it as follows:
 
-![image](https://user-images.githubusercontent.com/10338031/103213787-b69b3f80-4949-11eb-8f69-695a1096c139.png)
+![image](https://github.com/user-attachments/assets/c8be2dea-4f3f-4f37-986c-f84af4acce0d)
 
 At this point, WindowsPenPointer plugin is now properly set up, but for better experience it is recommended that you also do the following bindings:
 
-![image](https://user-images.githubusercontent.com/10338031/103214016-58bb2780-494a-11eb-9633-a80fcc213564.png)
+![image](https://github.com/user-attachments/assets/d40fc63e-8af5-49f6-86d1-a13c5c82a589)
 
 Don't forget to hit Apply! 🍞
+
