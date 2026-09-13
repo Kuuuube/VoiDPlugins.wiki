@@ -29,8 +29,6 @@ In order for WindowsInk to work, you'll have to set it as the active output mode
 
 ![Absolute](https://github.com/user-attachments/assets/a465d7c4-c328-406b-be86-e4dd0b6d3731)
 
-(You may choose either the absolute or relative variant)
-
 ### Bindings
 
 Then go to OTD -> Pen Settings. Verify that the pen tip is set to `Adaptive Binding: (Binding: Tip)` or click on the small button on the right side of the tip binding and set it as follows:
