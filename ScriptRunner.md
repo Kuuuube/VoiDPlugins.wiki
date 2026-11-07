@@ -8,6 +8,4 @@ OTD -> Plugins -> Plugin Manager -> ScriptRunner -> Install
 
 ## Usage
 
-Input script path to ScriptRunner's settings in Tool tab.
-
-Bind the script by right clicking to any bindable tablet property in Bindings tab.
+Bind the script by clicking the `...` next to any binding in the Pen, Mouse, or Auxiliary Settings tabs. Input the script path in the `Run` box.
