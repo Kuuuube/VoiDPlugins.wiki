@@ -19,13 +19,13 @@ This is an absolute output mode and it enables pen pressure support for all apps
 
 ## Installation
 
-OTD -> Plugins -> Plugin Manager -> WindowsInk -> Install
+OTD -> Plugins -> Plugin Manager -> WindowsPenPointer -> Install
 
 ## Setup
 
 ### Output Mode
 
-In order for WindowsInk to work, you'll have to set it as the active output mode of OTD as follows:
+In order for WindowsPenPointer to work, you'll have to set it as the active output mode of OTD as follows:
 
 ![Absolute](https://github.com/user-attachments/assets/a465d7c4-c328-406b-be86-e4dd0b6d3731)
 
