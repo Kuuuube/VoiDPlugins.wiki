@@ -1,6 +1,6 @@
 # VoiDPlugins
 
-VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.com/InfinityGhost/OpenTabletDriver).
+VoiDPlugins is a collection of extensions for [OpenTabletDriver](https://github.com/OpenTabletDriver/OpenTabletDriver).
 
 # Plugins
 
